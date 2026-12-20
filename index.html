@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Демонстрационный сайт с регистрацией, личным кабинетом и панелью администратора.">
+  <title>AXION — платформа с личным кабинетом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-page="home"><span class="brand-mark">A</span> AXION<span class="brand-light">/WEB</span></a>
+      <nav class="nav">
+        <a href="#" data-page="home" class="active">Главная</a>
+        <a href="#" data-page="features">Возможности</a>
+        <a href="#" data-page="about">О платформе</a>
+      </nav>
+      <div class="top-actions" id="topActions">
+        <button class="btn btn-ghost" data-page="login">Войти</button>
+        <button class="btn btn-primary" data-page="register">Создать аккаунт <span>↗</span></button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+    </header>
+
+    <main>
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="pulse"></span> DEMO-ПРОЕКТ · WEB PLATFORM</div>
+            <h1>Ваш цифровой<br><span>пространство.</span></h1>
+            <p class="hero-text">Современная веб-платформа с регистрацией пользователей, личными кабинетами и удобным управлением через панель администратора.</p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary btn-large" data-page="register">Попробовать платформу <span>↗</span></button>
+              <button class="btn btn-outline btn-large" data-page="features">Изучить возможности</button>
+            </div>
+            <div class="hero-proof"><div class="avatars"><i>A</i><i>X</i><i>+</i></div><span>Готовая основа для вашего проекта</span></div>
+          </div>
+          <div class="hero-visual">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="glass-card main-card">
+              <div class="card-top"><span class="mini-logo">A</span><span class="live"><b></b> SYSTEM ONLINE</span></div>
+              <div class="dashboard-title">Панель управления</div>
+              <div class="dash-sub">Обзор платформы · Сегодня</div>
+              <div class="stats">
+                <div><small>Пользователи</small><strong id="heroUsers">128</strong><em>↗ Активность</em></div>
+                <div><small>Заявки</small><strong>36</strong><em>↗ За неделю</em></div>
+              </div>
+              <div class="chart-label">Активность платформы <span>+18.4%</span></div>
+              <div class="chart"><span style="height:35%"></span><span style="height:54%"></span><span style="height:43%"></span><span style="height:70%"></span><span style="height:58%"></span><span style="height:84%"></span><span style="height:100%"></span><span style="height:76%"></span><span style="height:91%"></span></div>
+              <div class="card-bottom"><span>● Все системы работают</span><span>01 / 03</span></div>
+            </div>
+            <div class="floating-tag tag-top">✦ Полный контроль</div><div class="floating-tag tag-bottom">↗ Удобный интерфейс</div>
+          </div>
+        </div>
+        <div class="ticker"><span>DESIGN</span> ✳ <span>DEVELOPMENT</span> ✳ <span>USER EXPERIENCE</span> ✳ <span>ADMIN CONTROL</span> ✳ <span>SCALABLE WEB</span></div>
+        <div class="section-heading"><div class="eyebrow">ЧТО ВНУТРИ</div><h2>Всё необходимое<br>в одной системе.</h2></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">↗</div><h3>Регистрация</h3><p>Создание аккаунта, вход и сохранение пользовательских данных.</p><span>01 / AUTH</span></article>
+          <article class="feature-card"><div class="feature-icon">◫</div><h3>Личный кабинет</h3><p>Персональная страница пользователя с основной информацией.</p><span>02 / PROFILE</span></article>
+          <article class="feature-card"><div class="feature-icon">⌘</div><h3>Админ-панель</h3><p>Просмотр пользователей и управление демонстрационной платформой.</p><span>03 / CONTROL</span></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-features">
+        <div class="inner-page">
+          <div class="eyebrow">ВОЗМОЖНОСТИ</div><h1 class="inner-title">Инструменты для<br><span>роста проекта.</span></h1>
+          <p class="lead">Этот демонстрационный проект показывает, как может выглядеть современный сайт с авторизацией и разными уровнями доступа.</p>
+          <div class="feature-list">
+            <div><b>01</b><section><h3>Создание аккаунта</h3><p>Пользователь заполняет форму и получает личный кабинет.</p></section><span>↗</span></div>
+            <div><b>02</b><section><h3>Авторизация</h3><p>Вход в систему по электронной почте и паролю.</p></section><span>↗</span></div>
+            <div><b>03</b><section><h3>Панель пользователя</h3><p>Просмотр профиля, статуса аккаунта и доступных разделов.</p></section><span>↗</span></div>
+            <div><b>04</b><section><h3>Панель администратора</h3><p>Список зарегистрированных пользователей и базовое управление.</p></section><span>↗</span></div>
+          </div>
+          <button class="btn btn-primary btn-large" data-page="register">Создать аккаунт ↗</button>
+        </div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="inner-page">
+          <div class="eyebrow">О ПРОЕКТЕ</div><h1 class="inner-title">Не просто сайт.<br><span>Основа продукта.</span></h1>
+          <p class="lead">Такой формат подходит для сервисов, онлайн-платформ, закрытых сообществ, образовательных проектов и внутренних систем компаний.</p>
+          <div class="about-panel"><div><small>ТИП ПРОЕКТА</small><h3>Многостраничная веб-платформа</h3></div><div><small>ИНТЕРФЕЙС</small><h3>Адаптивный · Desktop / Mobile</h3></div><div><small>ФУНКЦИИ</small><h3>Регистрация · Профиль · Админка</h3></div></div>
+          <p class="notice">Важно: это демонстрационная версия. Данные хранятся только в браузере, поэтому её нельзя использовать для настоящих клиентов и конфиденциальных данных. Для рабочего запуска подключается сервер, база данных и безопасная авторизация.</p>
+        </div>
+      </section>
+
+      <section class="page auth-page" id="page-login">
+        <div class="auth-wrap"><div class="auth-side"><div class="eyebrow">С ВОЗВРАЩЕНИЕМ</div><h2>Рады видеть<br><span>снова.</span></h2><p>Войдите в свой аккаунт, чтобы продолжить работу.</p><div class="auth-decoration">AX / 01</div></div>
+          <form class="auth-card" id="loginForm"><div class="eyebrow">АККАУНТ</div><h2>Вход в систему</h2><p>Введите данные для входа.</p><label>Email<input type="email" id="loginEmail" placeholder="name@example.com" required></label><label>Пароль<input type="password" id="loginPassword" placeholder="Ваш пароль" required></label><div class="form-error" id="loginError"></div><button class="btn btn-primary full" type="submit">Войти в аккаунт ↗</button><div class="auth-switch">Нет аккаунта? <a href="#" data-page="register">Зарегистрироваться</a></div><div class="demo-hint">Демо-администратор: admin@axion.demo / Admin123!</div></form>
+        </div>
+      </section>
+
+      <section class="page auth-page" id="page-register">
+        <div class="auth-wrap"><div class="auth-side"><div class="eyebrow">НОВЫЙ УРОВЕНЬ</div><h2>Создайте<br><span>свой аккаунт.</span></h2><p>Регистрация занимает всего несколько минут.</p><div class="auth-decoration">AX / 02</div></div>
+          <form class="auth-card" id="registerForm"><div class="eyebrow">ПРИСОЕДИНЯЙТЕСЬ</div><h2>Регистрация</h2><p>Заполните данные ниже.</p><label>Ваше имя<input type="text" id="regName" placeholder="Как к вам обращаться" minlength="2" required></label><label>Email<input type="email" id="regEmail" placeholder="name@example.com" required></label><label>Пароль<input type="password" id="regPassword" placeholder="Минимум 6 символов" minlength="6" required></label><div class="form-error" id="registerError"></div><button class="btn btn-primary full" type="submit">Создать аккаунт ↗</button><div class="auth-switch">Уже есть аккаунт? <a href="#" data-page="login">Войти</a></div></form>
+        </div>
+      </section>
+
+      <section class="page account-page" id="page-dashboard">
+        <div class="account-head"><div><div class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</div><h1>Добро пожаловать,<br><span id="welcomeName">Пользователь</span>.</h1><p>Здесь находится информация о вашем аккаунте.</p></div><div class="account-badge">● ACCOUNT ACTIVE</div></div>
+        <div class="account-grid"><div class="account-card profile-card"><div class="profile-avatar" id="profileAvatar">U</div><h2 id="profileName">Пользователь</h2><p id="profileEmail">user@example.com</p><div class="role-pill">ПОЛЬЗОВАТЕЛЬ</div></div><div class="account-card"><small>ВАШ АККАУНТ</small><h3>Профиль создан</h3><p>Ваш аккаунт успешно зарегистрирован в демонстрационной системе.</p><div class="account-line"><span>Статус</span><b class="status-good">Активен</b></div><div class="account-line"><span>Уровень доступа</span><b>Пользователь</b></div><div class="account-line"><span>Дата регистрации</span><b id="profileDate">—</b></div></div></div>
+      </section>
+
+      <section class="page admin-page" id="page-admin">
+        <div class="admin-head"><div><div class="eyebrow">CONTROL CENTER / ADMIN</div><h1>Панель <span>управления.</span></h1><p>Управление демонстрационными аккаунтами.</p></div><div class="admin-label">◆ ADMIN ACCESS</div></div>
+        <div class="admin-stats"><div><small>Всего пользователей</small><strong id="userCount">0</strong><span>Зарегистрировано</span></div><div><small>Администраторы</small><strong id="adminCount">1</strong><span>Уровень доступа</span></div><div><small>Состояние системы</small><strong class="system-ok">ONLINE</strong><span>Демо-режим</span></div></div>
+        <div class="users-panel"><div class="users-heading"><div><h2>Пользователи</h2><p>Аккаунты, зарегистрированные в этом браузере.</p></div><input type="search" id="userSearch" placeholder="Поиск пользователя..."></div><div class="table-wrap"><table><thead><tr><th>ПОЛЬЗОВАТЕЛЬ</th><th>EMAIL</th><th>РОЛЬ</th><th>ДАТА</th><th>ДЕЙСТВИЕ</th></tr></thead><tbody id="usersTable"></tbody></table></div><div class="table-foot">Данные демонстрационные · <span id="tableTotal">0 записей</span></div></div>
+      </section>
+    </main>
+    <footer><a class="brand" href="#" data-page="home"><span class="brand-mark">A</span> AXION<span class="brand-light">/WEB</span></a><span>DEMO PLATFORM · 2026</span><span>DESIGNED FOR THE NEXT</span></footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
